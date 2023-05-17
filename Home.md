@@ -6,5 +6,5 @@ Por:
 *  ricaro casas perez: diseñador
 *  samuen antono mejia:  Programador
 *  juan diego moreno mosquqera: product owner, jefe de plataforma
-*  grado 11°
+<br> grado 11°
 
