@@ -5,7 +5,7 @@
 Por:
 *  juan pabo dominges agudelo: scrum master
 *  ricaro casas perez: diseñador
-*  samuen antono mejia:  Programador
+*  Samuel Antonio mejía:  Programador
 *  juan diego moreno mosquqera: product owner, jefe de plataforma
 <br> grado 11°
 
