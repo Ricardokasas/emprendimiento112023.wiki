@@ -1,5 +1,11 @@
 ## Objetivo general
-crear una app que permita mostrar la información acerca del emprendimiento de los delicreps
 
-## objetivos especificos
-consultar, diseñar, implementar, promocionar, 
+Nuestro objetivo en delicreps es convertirnos en la mejor opción para los amantes de los crepes, ofreciéndoles una experiencia única y deliciosa a través de la combinación de ingredientes frescos y de calidad, un servicio excepcional y una atmosfera acogedora.
+
+
+
+## objetivos específicos
+Consultar
+Diseñar
+Implementar
+Promocionar
