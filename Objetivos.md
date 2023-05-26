@@ -5,7 +5,7 @@ Nuestro objetivo en delicreps es convertirnos en la mejor opción para los amant
 
 
 ## objetivos específicos
-Consultar
-Diseñar
-Implementar
-Promocionar
+1. Consultar
+2. Diseñar
+3. Implementar
+4. Promocionar
