@@ -3,9 +3,9 @@
 
 
 Por:
-*  juan pabo dominges agudelo: scrum master
+*  juan pablo Domínguez Agudelo: scrum master
 *  ricaro casas perez: diseñador
 *  Samuel Antonio mejía:  Programador
-*  juan diego moreno mosquqera: product owner, jefe de plataforma
+*  juan diego moreno Mosquera: product owner, jefe de plataforma
 <br> grado 11°
 
