@@ -1,0 +1,5 @@
+Delicreps es un proyecto de emprendimiento que se enfoca en la creación y operación de un negocio gastronómico especializado en la elaboración y entrega de deliciosos crepes. El objetivo principal de Delicreps es ofrecer productos de alta calidad y sabor excepcional para satisfacer los gustos y preferencias de los clientes más exigentes.
+
+El proyecto se basa en la pasión por la comida y la creatividad culinaria, utilizando ingredientes frescos y de primera calidad para elaborar una amplia variedad de crepes dulces y salados, así como postres irresistibles que deleiten los sentidos y brinden una experiencia gastronómica única.
+
+Delicreps se caracteriza por su enfoque en la innovación y la personalización. Los clientes tienen la opción de elegir entre una amplia selección de ingredientes y sabores, permitiéndoles crear crepes y postres a su gusto y preferencia. Además, se ofrecen opciones vegetarianas y sin gluten para adaptarse a las necesidades dietéticas específicas.
