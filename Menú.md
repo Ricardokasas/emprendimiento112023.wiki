@@ -1,5 +1,5 @@
 ## Crepes Dulces
-1. Frutos Rojos con lechera
+1. Frutos Rojos con lecherita
 2. Frutos Rojos Con Mermelada 
 3. Frutos Rojos Con Nutella
 
