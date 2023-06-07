@@ -1,3 +1,5 @@
+**Corregir alcance basado en el nuevo S.I**
+** Ejemplo Permitir a los usuarios realizar pedidos**
 ### El alcance del proyecto podría tener las siguientes áreas:
 1. **Desarrollo del menú:** Se elaboraría y diseñaría un menú variado que incluya una amplia gama de crepes dulces y salados deliciosos.
 2. **Diseño del local:** Se llevaría a cabo el diseño y acondicionamiento de un espacio físico adecuado para la preparación y venta de los productos.
