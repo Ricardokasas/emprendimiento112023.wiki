@@ -1,1 +1,1 @@
-Realizar las debidas pruebas a los alimentos para que sean lo más sanos para los clientes, evitar excesos a la hora de elaborarlo y un buen sabor, ser lo debidamente aseado para evitar contaminar los alimentos.
+Actualmente el proyecto está en una fase inicial de pruebas y planificación de todos sus componentes.
