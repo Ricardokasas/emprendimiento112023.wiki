@@ -4,6 +4,6 @@
 3. Frutos Rojos Con Nutella
 
 ## kebaps
-1. Con Queso
-2. Con Jamón  y Queso 
-3. Con Pollo 
+1. Con verduras y carne de pollo
+2. Con verduras y ternera
+3. Solo carne(res, cerdo y pollo)
