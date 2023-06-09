@@ -5,5 +5,5 @@
 
 ## kebaps
 1. Con verduras y carne de pollo
-2. Con verduras y ternera
+2. Con verduras y Carne de Res
 3. Solo carne(res, cerdo y pollo)
