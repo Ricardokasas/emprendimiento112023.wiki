@@ -5,7 +5,7 @@ Nuestro objetivo en delicreps es convertirnos en la mejor opción para los amant
 
 
 ## objetivos específicos
-1. Consultar productos disponibles en linea
-2. Diseñar 
-3. Implementar
-4. Promocionar
+1. Consultar productos disponibles en línea
+2. Diseñar la interfaz grafica
+3. Implementar el menú y sus respectivos productos 
+4. Promocionar el espacio o el local
