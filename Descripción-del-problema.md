@@ -1,4 +1,4 @@
-## Antecedentes históricos
+## Antecedentes históricos ""PENDIENTE DE REVISAR""
 
 Historia de la crepe
 La crepe es una clase de panqueque originario de Francia, en la zona de Bretaña, cuyo origen se cree que se remonta al siglo XIII. Estos panqueques eran populares entre los agricultores campesinos debido a la facilidad de su elaboración, ya que se podían preparar con ingredientes baratos y fácilmente disponibles. Con el tiempo, se convirtió en uno de los platos más populares de Francia y se ha extendido a otros países de Europa y América. En Francia, el día de la Candelaria (2 de febrero) se celebra el Día Nacional del Crepe, donde familias y grupos de amigos preparan y comen crepes en todo el país.
