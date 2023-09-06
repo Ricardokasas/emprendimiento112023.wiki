@@ -3,9 +3,6 @@
 
 
 Por:
-*  Juan Pablo Domínguez Agudelo: Scrum master
-*  Ricardo Casas Perez: Diseñador
-*  Samuel Antonio mejía:  Programador
-*  Juan Diego Moreno Mosquera: Product owner, jefe de plataforma
+*  Ricardo Casas Perez: Todos los cargos
 <br> grado 11°.
 
